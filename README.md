@@ -245,8 +245,6 @@ Implemented two approaches to demonstrate data access control:
 ### 🏷️ Discount Impact
 
 - Electronics profit margin declines substantially as discount levels increase.
-  - 21–30% discount band → **6.09% margin**
-  - Above 30% discount band → **8.76% margin**
 - Higher discounts are associated with lower profit margins, particularly in Electronics.
 - The findings suggest the need for better discount governance and profitability monitoring.
 
