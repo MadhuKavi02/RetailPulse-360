@@ -271,21 +271,6 @@ Implemented two approaches to demonstrate data access control:
 
 ---
 
-## 💡 Business Recommendations
-
-The following recommendations are illustrative and demonstrate how the analysis could support business decisions if applied to real business data.
-
-| Area | Recommendation |
-|------|---------------|
-| **Discount Governance** | Review Electronics discounts above 20%, where delivered profit margins fall considerably. |
-| **Loss-Making Orders** | Conduct monthly reviews of loss-making orders to distinguish pricing issues from planned promotional activities. |
-| **Fashion Returns** | Investigate the 18.20% return rate at product and reason level before changing the product assortment. |
-| **Delivery Allocation** | Review delivery allocation to DTDC due to its comparatively low simulated on-time delivery performance. |
-| **Customer Retention** | Target the 216 at-risk customers with personalised retention campaigns. |
-| **Seasonal Planning** | Use festive-season demand patterns to plan inventory, promotions, and delivery capacity ahead of Q4. |
-
----
-
 ## ⚠️ Project Limitations
 
 - The dataset is **synthetic**, generated for portfolio purposes only, and does not represent actual company transactions.
