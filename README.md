@@ -265,7 +265,6 @@ Implemented two approaches to demonstrate data access control:
 ### 📅 Seasonal & Time Intelligence
 
 - Festive season (October–December) accounts for approximately **43.5% of annual orders**.
-- Overall order revenue declined by **2.05% in 2024** compared with 2023.
 - Delivered Sales declined by **1.45% YoY** in 2024.
 - Monthly and cumulative sales trends provide additional visibility into business performance over time.
 
